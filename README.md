@@ -94,9 +94,7 @@ pip install -r requirements.txt
 ```
 SafeStepAI/
 ├── deteccion_objetos.py   # Núcleo de detección (CLI + módulo reutilizable)
-├── app_gui.py             # Interfaz gráfica completa (versión principal)
 ├── app_gui_2.py           # Versión alternativa de la GUI
-├── app_gui_back.py        # Versión de respaldo de la GUI
 ├── requirements.txt       # Dependencias del proyecto
 ├── yolov8n.pt             # Modelo YOLO descargado (se genera automáticamente)
 ├── resumen_video.mp3      # Último audio de resumen generado
